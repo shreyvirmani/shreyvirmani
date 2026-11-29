@@ -1,10 +1,10 @@
 export const portfolioData = {
   personal: {
     name: "Shrey Virmani",
-    title: "AI/ML Engineer | AI Applications Developer",
-    tagline: "Building AI/ML systems, NLP pipelines, and practical AI applications.",
+    title: "Software & AI Engineering Student",
+    tagline: "Building practical AI products, backend systems, and modern web applications.",
     positioning: "Software & AI Engineering student focused on building production-oriented applications across Generative AI, Machine Learning, backend systems, and modern web development. Experienced with Python, FastAPI, React/Next.js, LLMs, RAG pipelines, multi-agent systems, and ML workflows, with hands-on experience deploying full-stack AI products.",
-    bio: "I am a Software & AI Engineering student focused on building production-oriented applications across Generative AI, Machine Learning, backend systems, and modern web development. My work spans the complete AI/ML lifecycle - data processing, feature engineering, model training, NLP, retrieval systems, and deploying AI/ML-powered products. Experienced with Python, FastAPI, React/Next.js, LLMs, RAG pipelines, multi-agent systems, and ML workflows, with hands-on experience deploying full-stack AI products.",
+    bio: "I’m a software and AI engineering student who builds production-oriented applications across Generative AI, machine learning, backend systems, and modern web development. I work with Python, FastAPI, React/Next.js, LLMs, RAG pipelines, multi-agent systems, and ML workflows, taking projects from idea through deployment.",
     location: "New Delhi, India",
     phone: "+91 9625465588",
     email: "shreyvirmani1905@gmail.com",
@@ -16,8 +16,8 @@ export const portfolioData = {
   },
   
   stats: [
-    { label: "Core Focus", value: "AI/ML, NLP & AI Systems" },
-    { label: "Additional Strength", value: "GenAI, RAG & Agents" },
+    { label: "Core Focus", value: "Software & AI Engineering" },
+    { label: "AI Systems", value: "GenAI, RAG & Agents" },
     { label: "Current B.Tech CGPA", value: "8.2/10" },
     { label: "Leadership Role", value: "VP @ ISTE MSIT" },
   ],

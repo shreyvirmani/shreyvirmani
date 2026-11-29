@@ -37,7 +37,7 @@ export default function EducationSection() {
               </div>
               <div>
                 <div className="text-xs text-slate-400 font-mono">Cumulative CGPA</div>
-                <div className="text-lg font-bold font-mono text-cyan-300">8.2/10</div>
+                <div className="text-lg font-bold font-mono text-cyan-300">{education.cgpa}</div>
               </div>
             </div>
             <div className="rounded-2xl bg-white/5 border border-white/10 p-4 flex items-center gap-3">

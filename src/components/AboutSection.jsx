@@ -29,9 +29,8 @@ export default function AboutSection() {
               {personal.bio}
             </p>
             <p className="text-slate-400 leading-relaxed">
-              I bring hands-on experience across the complete AI application lifecycle - data processing, NLP,
-              embeddings, retrieval, LLM integration, multi-agent workflows, backend APIs, database integration,
-              deployment, and productization - with a strong track record in hackathons and student leadership.
+              I enjoy carrying projects from an initial problem through implementation and deployment, and have
+              worked on products used by real participants as well as experiments in machine learning and document AI.
             </p>
             <div className="grid sm:grid-cols-2 gap-3 pt-3">
               {pillars.map((p, i) => {
@@ -63,7 +62,7 @@ export default function AboutSection() {
               <div className="mt-5 space-y-3">
                 <div className="flex items-center justify-between rounded-xl px-4 py-3 bg-white/5 border border-white/5">
                   <span className="text-sm text-slate-400">CGPA</span>
-                  <span className="font-mono font-bold text-cyan-300">8.2/10</span>
+                  <span className="font-mono font-bold text-cyan-300">{portfolioData.education.cgpa}</span>
                 </div>
                 <div className="flex items-center justify-between rounded-xl px-4 py-3 bg-white/5 border border-white/5">
                   <span className="text-sm text-slate-400">Graduating</span>

@@ -68,16 +68,16 @@ export default function Hero() {
             <span className="text-cyan-400">.</span>
           </h1>
 
-          <p className="reveal mt-5 h-8 font-mono text-lg sm:text-xl text-indigo-300">
+          <p aria-live="polite" className="reveal mt-5 h-8 font-mono text-lg sm:text-xl text-indigo-300">
             <span className="text-slate-500">&gt; </span>
             {typed}
             <span className="inline-block w-[2px] h-5 ml-0.5 bg-cyan-400 align-middle animate-pulse" />
           </p>
 
           <p className="reveal mt-6 text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-            I build AI/ML systems and AI applications - from{' '}
-            <span className="text-white">AI/ML pipelines and NLP systems</span> to{' '}
-            <span className="text-white">RAG, multi-agent workflows, and full-stack deployment</span>.
+            I build production-oriented applications across{' '}
+            <span className="text-white">Generative AI, machine learning, and backend systems</span>,{' '}
+            from RAG and multi-agent workflows to full-stack products.
           </p>
 
           {/* CTAs */}
