@@ -9,6 +9,7 @@ import ExperienceSection from './components/ExperienceSection';
 import EducationSection from './components/EducationSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import CursorEffect from './components/CursorEffect';
 
 // The WebGL particle background pulls in three.js (~500 kB). Load it lazily so
 // it never blocks the first paint - the page is fully usable without it.
@@ -64,6 +65,7 @@ export default function App() {
 
       {/* Interactive overlays */}
       <ScrollEffects />
+      <CursorEffect />
 
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 

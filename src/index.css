@@ -41,6 +41,29 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Soft pointer spotlight for mouse and trackpad users. */
+.cursor-spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-500px, -500px, 0);
+  transition: opacity 220ms ease;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.10), rgba(129, 140, 248, 0.045) 38%, transparent 72%);
+  filter: blur(10px);
+  will-change: transform, opacity;
+}
+.cursor-spotlight-visible { opacity: 1; }
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .cursor-spotlight { display: none; }
+}
+
 @media (pointer: coarse) {
   body {
     scrollbar-width: thin;
