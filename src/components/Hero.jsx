@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, ExternalLink, Mail, MapPin, FileText } from 'lucide-react';
+import { ArrowRight, Download, ExternalLink, Mail, MapPin } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { GithubIcon, LinkedinIcon, InstagramIcon } from './Icons';
 
@@ -81,10 +81,20 @@ export default function Hero() {
           </p>
 
           {/* CTAs */}
-          <div className="reveal mt-9 flex flex-wrap gap-3">
+          <div className="reveal mt-9 flex flex-wrap items-center gap-3">
+            <a
+              href={personal.resume}
+              target="_blank"
+              rel="noreferrer"
+              className="group relative inline-flex items-center gap-2.5 rounded-full border border-cyan-200/50 bg-gradient-to-r from-cyan-400 via-sky-500 to-indigo-500 px-7 py-3.5 text-sm font-bold text-white shadow-[0_0_32px_rgba(56,189,248,0.35)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_42px_rgba(56,189,248,0.55)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+            >
+              <Download className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
+              View My Résumé
+              <span className="rounded-full bg-white/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide">PDF</span>
+            </a>
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 shadow-lg shadow-indigo-500/25 transition-all hover:shadow-indigo-400/40 hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-slate-100 glass transition-all hover:-translate-y-0.5 hover:border-cyan-400/40"
             >
               View Projects
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -95,15 +105,6 @@ export default function Hero() {
             >
               <Mail className="w-4 h-4" />
               Get in Touch
-            </a>
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium text-slate-100 glass hover:border-cyan-400/40 transition-all hover:-translate-y-0.5"
-            >
-              <FileText className="w-4 h-4 text-cyan-400" />
-              Resume
             </a>
           </div>
 
